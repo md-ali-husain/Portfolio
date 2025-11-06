@@ -1,0 +1,81 @@
+.home-section {
+  position: relative;
+  background-color: #0a192f;
+  min-height: 100vh;
+  color: #64ffda;
+  padding: 120px 0;
+}
+
+.home-content {
+  padding: 2rem 0;
+  text-align: left;
+}
+
+.home-header {
+  padding-top: 7rem;
+}
+
+.heading {
+  font-size: 2.4rem;
+  font-weight: 600;
+  color: #64ffda;
+  padding-bottom: 20px;
+}
+
+.heading-name {
+  font-size: 2.5rem;
+  color: #64ffda;
+}
+
+.main-name {
+  color: #64ffda;
+}
+
+.wave {
+  animation: wave 1.8s infinite;
+  display: inline-block;
+}
+
+.type-wrapper {
+  padding: 20px 0;
+  min-height: 60px;
+  color: #64ffda;
+  position: relative;
+  z-index: 2;
+  pointer-events: none; /* ✅ ADD THIS - prevents Type from blocking clicks */
+}
+/* Update your .intro-button with this additional line */
+.intro-button {
+  display: inline-block;
+  background: transparent;
+  border: 2px solid #64ffda;
+  color: #64ffda;
+  padding: 10px 30px;
+  border-radius: 5px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  margin-top: 25px;
+  cursor: pointer;
+  text-decoration: none;
+  position: relative;
+  z-index: 5;
+  pointer-events: auto; /* ✅ ADD THIS LINE */
+}
+
+.intro-button:hover {
+  background: #64ffda;
+  background: #64ffda;
+  color: #0a192f;
+}
+
+@keyframes wave {
+  0% { transform: rotate(0deg); }
+  10% { transform: rotate(14deg); }
+  20% { transform: rotate(-8deg); }
+  30% { transform: rotate(14deg); }
+  40% { transform: rotate(-4deg); }
+  50% { transform: rotate(10deg); }
+  60% { transform: rotate(0deg); }
+  100% { transform: rotate(0deg); }
+}
